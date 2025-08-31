@@ -51,7 +51,7 @@ export default function TaskChecklist() {
 
   return (
     <div className="max-w-md mx-auto p-6 bg-white rounded-lg shadow-md mt-10">
-      <h1 className="text-2xl font-bold mb-4 text-center text-gray-800">Task Checklist</h1>
+      <h1 className="text-2xl font-bold mb-4 text-center text-black">Task Checklist</h1>
       
       <div className="flex gap-2 mb-4">
         <input
@@ -60,7 +60,7 @@ export default function TaskChecklist() {
           onChange={(e) => setNewTask(e.target.value)}
           onKeyPress={(e) => e.key === 'Enter' && addTask()}
           placeholder="Add a new task..."
-          className="flex-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="flex-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-black placeholder:text-gray-500"
         />
         <button
           onClick={addTask}
@@ -79,7 +79,7 @@ export default function TaskChecklist() {
               onChange={() => toggleTask(task.id)}
               className="h-5 w-5 text-blue-500 rounded focus:ring-blue-500"
             />
-            <span className={`flex-1 ${task.completed ? 'line-through text-gray-500' : ''}`}>
+            <span className={`flex-1 ${task.completed ? 'line-through text-gray-500' : 'text-black'}`}>
               {task.text}
             </span>
             <button
