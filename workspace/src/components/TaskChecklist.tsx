@@ -50,7 +50,7 @@ export default function TaskChecklist() {
   };
 
   return (
-    <div className="max-w-md mx-auto p-6 bg-white rounded-lg shadow-md mt-10">
+    <div className="max-w-md mx-auto p-6 bg-white/90 backdrop-blur-sm rounded-lg shadow-md mt-10">
       <h1 className="text-2xl font-bold mb-4 text-center text-black">Task Checklist</h1>
       
       <div className="flex gap-2 mb-4">
@@ -72,7 +72,7 @@ export default function TaskChecklist() {
 
       <ul className="space-y-2">
         {tasks.map(task => (
-          <li key={task.id} className="flex items-center gap-2 p-2 bg-gray-50 rounded-md">
+          <li key={task.id} className="flex items-center gap-2 p-2 bg-white/80 backdrop-blur-sm rounded-md">
             <input
               type="checkbox"
               checked={task.completed}
